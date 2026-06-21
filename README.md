@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Menna Mohamed 👋
 
-<!--
-**mennamohamed111675/mennamohamed111675** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on building responsive, user-friendly web applications using HTML, CSS, JavaScript, and React.js.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Software Engineering Graduate
+- 💻 Frontend Developer / React.js learner
+- 📍 Based in Cairo, Egypt
+- 🚀 Building real-world portfolio projects
+- 🌱 Currently improving React, Next.js, TypeScript, and Tailwind CSS
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Git & GitHub
+- Responsive Web Design
+
+## Featured Projects
+
+### Egypt Trip & Ride
+Tourism trips and private car booking frontend project.
+
+### E-commerce Storefront
+Modern e-commerce storefront with product listing, filters, cart, and checkout summary.
+
+### 3D Portfolio Website
+Interactive 3D-style personal portfolio website.
+
+## Contact
+
+- Email: menna.mohamed7559@icloud.com
+- LinkedIn: www.linkedin.com/in/menna-mohamed-765056382
