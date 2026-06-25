@@ -1,14 +1,14 @@
-# Hi, I'm Menna Mohamed 👋
+# Hi, I'm Menna Mohamed 
 
 Frontend Developer focused on building responsive, user-friendly web applications using HTML, CSS, JavaScript, and React.js.
 
 ## About Me
 
-- 🎓 Software Engineering Graduate
-- 💻 Frontend Developer / React.js learner
-- 📍 Based in Cairo, Egypt
-- 🚀 Building real-world portfolio projects
-- 🌱 Currently improving React, Next.js, TypeScript, and Tailwind CSS
+-  Software Engineering Graduate
+-  Frontend Developer / React.js learner
+-  Based in Cairo, Egypt
+-  Building real-world portfolio projects
+-  Currently improving React, Next.js, TypeScript, and Tailwind CSS
 
 ## Tech Stack
 
